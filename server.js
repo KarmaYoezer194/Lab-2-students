@@ -50,6 +50,7 @@ app.get("/api/students/:id", (req, res) => {
   }
 });
 
+
 app.post("/api/students", (req, res) => {
   const newStudent = req.body;
   newStudent.id = students.length ? students[students.length - 1].id + 1 : 1;
